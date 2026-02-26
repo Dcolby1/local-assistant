@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Local data (user's database and personality - don't share)
+data/
+
+# Exe + PyInstaller runtime files (built locally, too large for git)
+LocalAssistant.exe
+_internal/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

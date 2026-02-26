@@ -1,0 +1,25 @@
+# Local Desktop Assistant Configuration
+# All data stays on your machine. No network calls except to local Ollama.
+
+llm:
+  model: "llama3.1:8b"
+  host: "http://localhost:11434"
+  temperature: 0.7
+  context_window: 4096
+
+privacy:
+  # Directories the assistant is ALLOWED to scan. Nothing else is touched.
+  allowed_directories: []
+  # Log every action the assistant takes
+  enable_audit_log: true
+  # How long to keep audit logs (days). 0 = forever.
+  audit_retention_days: 0
+
+database:
+  path: "data/assistant.db"
+
+ui:
+  theme: "dark"  # dark or light
+  accent_color: "#6C5CE7"  # Purple accent
+  window_width: 1100
+  window_height: 750
